@@ -4,15 +4,15 @@
     .version = "0.7.1",
     .dependencies = .{
         .clap = .{
-            .url = "git+https://github.com/Hejsil/zig-clap.git#e91d66b1abba2024cd2e816426f14d233d3dad9a",
-            .hash = "clap-0.12.0-oBajB2LpAQD1BQpAukHcuwhIUoHWYNy2DzU6lDW2v2N8",
+            .url = "git+https://github.com/Hejsil/zig-clap#f136e0260178bca9c25ffee4489c2a40f38afc1e",
+            .hash = "clap-0.12.0-oBajB2rpAQB-e3bjPSp_7lz0ufXrTqmMU400qq8Gv8Gp",
         },
         .eui = .{
-            .url = "git+https://github.com/rito1998/zig-eui#1aa567ab9cde1601f1143e727f8748347efe2203",
-            .hash = "eui-0.1.0--PejydEnAACiOVK8bxylIzJHw5Z8HieisHMkOPYGqIIz",
+            .url = "git+https://github.com/rito1998/zig-eui#074fdaa6f6f4a089dbca7793dba3cdbd2099aa19",
+            .hash = "eui-0.1.0--PejybYnAABdm9Vi0VZ0voklKQ9KAcZ9nuzt-eWLRt8G",
         },
     },
-    .minimum_zig_version = "0.17.0-dev.1422+e863bf3be",
+    .minimum_zig_version = "0.17.1",
     .paths = .{
         "build.zig",
         "build.zig.zon",

@@ -120,12 +120,17 @@ pub fn readAliasFile(allocator: Allocator, io: Io) ArrayList(Alias) {
     };
     debug.assert(slice_nt.len == file_stats.size);
 
-    const alias_list_slice = std.zon.parse.fromSliceAlloc(
+    var diagnostics: std.zon.parse.Diagnostics = undefined;
+
+    const alias_list_slice = std.zon.parse.fromSlice(
         []Alias,
-        allocator,
-        buffer_nt,
-        null,
-        .{ .ignore_unknown_fields = true },
+        .{
+            .arena = allocator,
+            .diagnostics = &diagnostics,
+            .gpa = allocator,
+            .source = buffer_nt,
+            .ignore_unknown_fields = true,
+        },
     ) catch |err| {
         log.err("Error parsing alias file: {}", .{err});
         process.exit(1);
