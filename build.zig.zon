@@ -4,8 +4,8 @@
     .version = "0.7.1",
     .dependencies = .{
         .clap = .{
-            .url = "git+https://github.com/Hejsil/zig-clap#f136e0260178bca9c25ffee4489c2a40f38afc1e",
-            .hash = "clap-0.12.0-oBajB2rpAQB-e3bjPSp_7lz0ufXrTqmMU400qq8Gv8Gp",
+            .url = "git+https://github.com/Hejsil/zig-clap#dd42665b94763d5b50c0e59fd7818a31ee365b7c",
+            .hash = "clap-0.12.0-oBajB3LpAQBvCteIY_KEK8wXlHGrgOrxfDzYrjvpYjl_",
         },
         .eui = .{
             .url = "git+https://github.com/rito1998/zig-eui#074fdaa6f6f4a089dbca7793dba3cdbd2099aa19",
