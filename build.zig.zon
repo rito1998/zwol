@@ -12,7 +12,7 @@
             .hash = "eui-0.1.0--PejybYnAABdm9Vi0VZ0voklKQ9KAcZ9nuzt-eWLRt8G",
         },
     },
-    .minimum_zig_version = "0.17.1",
+    .minimum_zig_version = "0.18.0-dev.1708+99ab0934a",
     .paths = .{
         "build.zig",
         "build.zig.zon",
