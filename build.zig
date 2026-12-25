@@ -40,29 +40,11 @@ pub fn build(b: *std.Build) void {
             },
         }),
     });
-
     b.installArtifact(exe);
 
-    // ------------------------- CHECK FOR ZLS --------------------------
-    // see https://zigtools.org/zls/guides/build-on-save/
-    const exe_check = b.addExecutable(.{
-        .name = "zwol",
-        .root_module = b.createModule(.{
-            .root_source_file = b.path("src/main.zig"),
-            .target = target,
-            .optimize = optimize,
-            .imports = &.{
-                .{ .name = "wol", .module = wol },
-                .{ .name = "clap", .module = clap },
-                .{ .name = "eui", .module = eui },
-                .{ .name = "build_zig_zon", .module = build_zig_zon },
-            },
-        }),
-    });
-    // Note there is no `b.installArtifact(exe_check);` here.
-    // The "check" step which will be detected by ZLS and automatically enable Build-On-Save.
+    // check step for ZLS, see https://zigtools.org/zls/guides/build-on-save/
     const check = b.step("check", "This step is for ZLS build-on-save.");
-    check.dependOn(&exe_check.step);
+    check.dependOn(&exe.step);
 
     // ------------------------------ RUN -------------------------------
     const run_step = b.step("run", "Run the program");
